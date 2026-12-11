@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: Preliminary citation metadata for this local manuscript.
+title: Independent Numerical Reconstruction and Reproduction of a GPU-Observed FP16
+  Accumulation Discrepancy Using Exact CPU Arithmetic
+authors:
+- given-names: Thales
+  family-names: Rangel
+  orcid: https://orcid.org/0000-0002-0629-9731
+version: 1.0.0
+preferred-citation:
+  type: unpublished
+  title: Independent Numerical Reconstruction and Reproduction of a GPU-Observed FP16
+    Accumulation Discrepancy Using Exact CPU Arithmetic
+  authors:
+  - given-names: Thales
+    family-names: Rangel
+    orcid: https://orcid.org/0000-0002-0629-9731
+  doi: '{{BH_DOI}}'

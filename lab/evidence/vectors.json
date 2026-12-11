@@ -1,0 +1,87 @@
+{
+  "provenance": {
+    "kind": "SYNTHETIC",
+    "generator": "Hand-specified deterministic analytical cases created for CIAA-M01 R03",
+    "external_data": false
+  },
+  "models": {
+    "fp16": {"input": "FP16", "accumulator": "FP16", "output": "FP16", "order": "forward"},
+    "fp16_reverse": {"input": "FP16", "accumulator": "FP16", "output": "FP16", "order": "reverse"},
+    "fp16_wide": {"input": "FP16", "accumulator": "FP32", "output": "FP16", "order": "forward"},
+    "fp16_wide_reverse": {"input": "FP16", "accumulator": "FP32", "output": "FP16", "order": "reverse"},
+    "bf16": {"input": "BF16", "accumulator": "BF16", "output": "BF16", "order": "forward"},
+    "fp32": {"input": "FP32", "accumulator": "FP32", "output": "FP32", "order": "forward"},
+    "fp64": {"input": "FP64", "accumulator": "FP64", "output": "FP64", "order": "forward"},
+    "fp32_to_fp16": {"input": "FP32", "accumulator": "FP32", "output": "FP16", "order": "forward"},
+    "fp32_narrow_acc": {"input": "FP32", "accumulator": "FP16", "output": "FP64", "order": "forward"}
+  },
+  "cases": [
+    {
+      "id": "tie_and_cancellation",
+      "inputs": ["1", "1/2048", "-1"],
+      "models": ["fp16", "fp16_reverse", "fp16_wide", "fp16_wide_reverse", "bf16", "fp32", "fp64"],
+      "comparisons": [["fp16", "fp16_wide"], ["fp16_reverse", "fp16_wide_reverse"]]
+    },
+    {
+      "id": "mixed_magnitudes",
+      "inputs": ["2048", "1", "1", "-2048", "1/65536"],
+      "models": ["fp16", "fp16_reverse", "fp16_wide", "fp16_wide_reverse"],
+      "comparisons": [["fp16", "fp16_wide"], ["fp16_reverse", "fp16_wide_reverse"]]
+    },
+    {
+      "id": "bf16_midpoint",
+      "inputs": ["1", "1/256", "1/256", "-1"],
+      "models": ["bf16", "fp16", "fp32", "fp64"]
+    },
+    {
+      "id": "input_quantization_and_operand_conversion",
+      "inputs": ["1/10", "1/5", "-3/10", "1/7", "-1/11"],
+      "models": ["fp16", "fp16_wide", "bf16", "fp32", "fp64", "fp32_to_fp16", "fp32_narrow_acc"]
+    },
+    {
+      "id": "gradual_underflow_and_conversion_ties",
+      "inputs": ["1/33554432", "3/33554432", "-1/33554432", "-1/16777216"],
+      "models": ["fp16", "fp16_wide", "fp32_to_fp16", "fp64"]
+    },
+    {
+      "id": "subnormal_additions",
+      "inputs": ["1/16777216", "1/16777216", "-1/16777216"],
+      "models": ["fp16", "fp16_wide", "fp32_to_fp16"]
+    },
+    {
+      "id": "accumulator_and_output_overflow",
+      "inputs": ["65504", "16", "-65504"],
+      "models": ["fp16", "fp16_wide", "fp32", "fp64"]
+    },
+    {
+      "id": "bf16_and_fp32_input_overflow",
+      "inputs": ["1e40", "-1e40", "1"],
+      "models": ["bf16", "fp32", "fp64"]
+    },
+    {
+      "id": "fp64_input_overflow",
+      "inputs": ["1e309"],
+      "models": ["fp64"]
+    },
+    {
+      "id": "output_only_overflow",
+      "inputs": ["70000"],
+      "models": ["fp32_to_fp16", "fp32", "fp32_narrow_acc"]
+    },
+    {
+      "id": "nonfinite_operands",
+      "inputs": ["inf", "5", "-inf", "nan"],
+      "models": ["fp16", "bf16", "fp32", "fp64"]
+    },
+    {
+      "id": "signed_zeros",
+      "inputs": ["-0", "-0", "0"],
+      "models": ["fp16", "bf16", "fp32", "fp64"]
+    },
+    {
+      "id": "empty_sum",
+      "inputs": [],
+      "models": ["fp16", "bf16", "fp32", "fp64"]
+    }
+  ]
+}

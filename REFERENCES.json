@@ -1,0 +1,295 @@
+{
+  "verification": "REUSED_M02_DOCUMENTARY_REVIEW_AND_M01_BYTE_VERIFIED_ARTIFACT",
+  "prior_art_sources": 18,
+  "total_references": 20,
+  "sources": [
+    {
+      "id": "IEEE",
+      "authors": "IEEE",
+      "title": "IEEE Standard for Floating-Point Arithmetic",
+      "date": "2019",
+      "url": "https://standards.ieee.org/ieee/754/6210/",
+      "doi": null,
+      "version": "754-2019",
+      "verification": "PUBLIC_DOCUMENTARY_VERIFIED",
+      "capability": {
+        "pt": "Formatos, arredondamento e condições de exceção.",
+        "en": "Formats, rounding and exception conditions."
+      }
+    },
+    {
+      "id": "HIGHAM",
+      "authors": "Nicholas J. Higham",
+      "title": "The Accuracy of Floating Point Summation",
+      "date": "1993",
+      "url": "https://epubs.siam.org/doi/10.1137/0914050",
+      "doi": "10.1137/0914050",
+      "version": null,
+      "verification": "PUBLIC_DOCUMENTARY_VERIFIED",
+      "capability": {
+        "pt": "Análise de erro e experimentos para diferentes ordens e métodos de soma.",
+        "en": "Error analysis and experiments for different summation orders and methods."
+      }
+    },
+    {
+      "id": "KAHAN",
+      "authors": "William Kahan",
+      "title": "Further Remarks on Reducing Truncation Errors",
+      "date": "1965",
+      "url": "https://convexoptimization.com/TOOLS/Kahan.pdf",
+      "doi": "10.1145/363707.363723",
+      "version": null,
+      "verification": "PUBLIC_DOCUMENTARY_VERIFIED",
+      "capability": {
+        "pt": "Soma compensada com correção do erro de arredondamento.",
+        "en": "Compensated summation with a correction for rounding error."
+      }
+    },
+    {
+      "id": "OGITA",
+      "authors": "Takeshi Ogita, Siegfried M. Rump, Shin’ichi Oishi",
+      "title": "Accurate Sum and Dot Product",
+      "date": "2005",
+      "url": "https://ogilab.w.waseda.jp/ogita/math/doc/2005_OgRuOi.pdf",
+      "doi": "10.1137/030601818",
+      "version": null,
+      "verification": "PUBLIC_DOCUMENTARY_VERIFIED",
+      "capability": {
+        "pt": "Transformações sem erro e algoritmos de soma e produto escalar com estimativas de precisão ampliada.",
+        "en": "Error-free transformations and sum and dot-product algorithms with extended-accuracy estimates."
+      }
+    },
+    {
+      "id": "MIXED",
+      "authors": "Nicholas J. Higham, Theo Mary",
+      "title": "Mixed precision algorithms in numerical linear algebra",
+      "date": "2022",
+      "url": "https://www.cambridge.org/core/journals/acta-numerica/article/mixed-precision-algorithms-in-numerical-linear-algebra/43CA701BA29251B5790C653E66F46197",
+      "doi": "10.1017/S0962492922000022",
+      "version": null,
+      "verification": "PUBLIC_DOCUMENTARY_VERIFIED",
+      "capability": {
+        "pt": "Uso seletivo de diferentes precisões e seus compromissos de custo e exatidão.",
+        "en": "Selective use of different precisions and the resulting cost–accuracy tradeoffs."
+      }
+    },
+    {
+      "id": "STEELE",
+      "authors": "Guy L. Steele Jr., Jon L. White",
+      "title": "How to print floating-point numbers accurately",
+      "date": "2004",
+      "url": "https://doi.org/10.1145/989393.989431",
+      "doi": "10.1145/989393.989431",
+      "version": null,
+      "verification": "PUBLIC_DOCUMENTARY_VERIFIED",
+      "capability": {
+        "pt": "Reedição do trabalho PLDI de 1990 sobre conversão binário–decimal recuperável. A regra de publicação é diferente da usada por Yasha.",
+        "en": "Reprint of the 1990 PLDI work on recoverable binary-to-decimal conversion. Its printing rule differs from Yasha’s."
+      }
+    },
+    {
+      "id": "NEAL",
+      "authors": "Radford M. Neal",
+      "title": "Fast exact summation using small and large superaccumulators",
+      "date": "2015",
+      "url": "https://arxiv.org/abs/1505.05571",
+      "doi": null,
+      "version": null,
+      "verification": "PUBLIC_DOCUMENTARY_VERIFIED",
+      "capability": {
+        "pt": "Soma exata por superacumuladores seguida de arredondamento final.",
+        "en": "Exact summation with superaccumulators followed by final rounding."
+      }
+    },
+    {
+      "id": "MPFR",
+      "authors": "GNU MPFR project",
+      "title": "GNU MPFR manual",
+      "date": null,
+      "url": "https://www.mpfr.org/mpfr-current/mpfr.html",
+      "doi": null,
+      "version": "4.2.2",
+      "verification": "PUBLIC_DOCUMENTARY_VERIFIED",
+      "capability": {
+        "pt": "Precisão parametrizável e arredondamento correto, inclusive em mpfr_sum. A adaptação de faixa e subnormais para emular um formato requer configuração.",
+        "en": "Configurable precision and correct rounding, including mpfr_sum. Emulating a target format requires configuring range and subnormal behavior."
+      }
+    },
+    {
+      "id": "SOFTFLOAT",
+      "authors": "John R. Hauser",
+      "title": "Berkeley SoftFloat Release 3e: Library Interface",
+      "date": "2018-01-20",
+      "url": "https://www.jhauser.us/arithmetic/SoftFloat-3/doc/SoftFloat.html",
+      "doi": null,
+      "version": "3e",
+      "verification": "PUBLIC_DOCUMENTARY_VERIFIED",
+      "capability": {
+        "pt": "Emulação de operações binárias, incluindo FP16, FP32 e FP64. BF16 está fora dos cinco formatos listados na interface.",
+        "en": "Software emulation of binary operations, including FP16, FP32 and FP64. BF16 falls outside the five formats listed in the interface."
+      }
+    },
+    {
+      "id": "EXBLAS",
+      "authors": "ExBLAS project",
+      "title": "ExBLAS — Exact (fast, accurate, and reproducible) BLAS library",
+      "date": null,
+      "url": "https://github.com/riakymch/exblas",
+      "doi": null,
+      "version": "1.0",
+      "verification": "PUBLIC_DOCUMENTARY_VERIFIED",
+      "capability": {
+        "pt": "ExSUM para redução paralela reprodutível e precisa, com comparação opcional contra MPFR. O artigo associado nesta revisão detalha a redução corretamente arredondada.",
+        "en": "ExSUM for reproducible, accurate parallel reduction, with optional comparison against MPFR. The related paper in this review details correctly rounded reduction."
+      }
+    },
+    {
+      "id": "PARALLEL",
+      "authors": "Sylvain Collange, David Defour, Stef Graillat, Roman Iakymchuk",
+      "title": "Numerical reproducibility for the parallel reduction on multi- and many-core architectures",
+      "date": "2015",
+      "url": "https://perso.lip6.fr/Stef.Graillat/papers/parco2015.pdf",
+      "doi": "10.1016/j.parco.2015.09.001",
+      "version": null,
+      "verification": "PUBLIC_DOCUMENTARY_VERIFIED",
+      "capability": {
+        "pt": "Redução paralela corretamente arredondada com expansões e superacumuladores.",
+        "en": "Correctly rounded parallel reduction using expansions and superaccumulators."
+      }
+    },
+    {
+      "id": "REPROBLAS",
+      "authors": "James Demmel, Willow Ahrens, Hong Diep Nguyen",
+      "title": "Efficient Reproducible Floating Point Summation and BLAS",
+      "date": "2016",
+      "url": "https://www2.eecs.berkeley.edu/Pubs/TechRpts/2016/EECS-2016-121.html",
+      "doi": null,
+      "version": "UCB/EECS-2016-121",
+      "verification": "PUBLIC_DOCUMENTARY_VERIFIED",
+      "capability": {
+        "pt": "Acumulador com bins para redução reprodutível em diferentes ordens sob hipóteses declaradas. A garantia de reprodutibilidade é distinta da exatidão.",
+        "en": "Binned accumulator for order-independent reproducible reduction under stated assumptions. Reproducibility and exactness are distinct guarantees."
+      }
+    },
+    {
+      "id": "FPBENCH",
+      "authors": "Nasrine Damouche, Matthieu Martel, Pavel Panchekha, Chen Qiu, Alex Sanchez-Stern, Zachary Tatlock",
+      "title": "Toward a Standard Benchmark Format and Suite for Floating-Point Analysis",
+      "date": "2016",
+      "url": "https://fptalks.org/nsv16-paper.pdf",
+      "doi": null,
+      "version": null,
+      "verification": "PUBLIC_DOCUMENTARY_VERIFIED",
+      "capability": {
+        "pt": "Formato, métricas e corpus para comparar ferramentas de análise. O formato serve à interoperabilidade entre analisadores.",
+        "en": "Format, metrics and corpus for comparing analysis tools. The format supports interoperability across analyzers."
+      }
+    },
+    {
+      "id": "FPTAYLOR",
+      "authors": "Alexey Solovyev, Marek Baranowski, Ian Briggs, Charles Jacobsen, Zvonimir Rakamaric, Ganesh Gopalakrishnan",
+      "title": "Rigorous Estimation of Floating-Point Round-off Errors with Symbolic Taylor Expansions",
+      "date": "2018",
+      "url": "https://soarlab.org/publications/2018_toplas_sbbjrg/",
+      "doi": "10.1145/3230733",
+      "version": null,
+      "verification": "PUBLIC_DOCUMENTARY_VERIFIED",
+      "capability": {
+        "pt": "Estima limites rigorosos com expansões simbólicas de Taylor sobre expressões e domínios declarados.",
+        "en": "Estimates rigorous bounds using symbolic Taylor expansions over stated expressions and domains."
+      }
+    },
+    {
+      "id": "GAPPA",
+      "authors": "Guillaume Melquiond",
+      "title": "Gappa User’s Guide",
+      "date": null,
+      "url": "https://gappa.gitlabpages.inria.fr/gappa/",
+      "doi": null,
+      "version": null,
+      "verification": "PUBLIC_DOCUMENTARY_VERIFIED",
+      "capability": {
+        "pt": "Verificação formal de propriedades de programas e circuitos numéricos por expressões, intervalos e operadores de arredondamento.",
+        "en": "Formal verification of numerical program and circuit properties through expressions, intervals and rounding operators."
+      }
+    },
+    {
+      "id": "HERBIE",
+      "authors": "Pavel Panchekha, Alex Sanchez-Stern, James R. Wilcox, Zachary Tatlock",
+      "title": "Automatically Improving Accuracy for Floating Point Expressions",
+      "date": "2015",
+      "url": "https://homes.cs.washington.edu/~ztatlock/599z-17sp/papers/herbie-panchekha-pldi15.pdf",
+      "doi": null,
+      "version": null,
+      "verification": "PUBLIC_DOCUMENTARY_VERIFIED",
+      "capability": {
+        "pt": "Busca heurística por reescritas mais precisas orientada por amostragem no trabalho original.",
+        "en": "Heuristic search for more accurate rewrites guided by sampling in the original paper."
+      }
+    },
+    {
+      "id": "VARITY",
+      "authors": "Anwar Hossain Zahid, Ignacio Laguna, Wei Le",
+      "title": "Testing GPU Numerics: Finding Numerical Differences Between NVIDIA and AMD GPUs",
+      "date": "2024-10-11",
+      "url": "https://arxiv.org/abs/2410.09172",
+      "doi": "10.48550/arXiv.2410.09172",
+      "version": "arXiv v1",
+      "verification": "PUBLIC_DOCUMENTARY_VERIFIED",
+      "capability": {
+        "pt": "Testes diferenciais executados em GPUs para estudar fontes de divergência numérica.",
+        "en": "Differential tests run on GPUs to study sources of numerical discrepancies."
+      }
+    },
+    {
+      "id": "TESTFLOAT",
+      "authors": "John R. Hauser",
+      "title": "Berkeley TestFloat",
+      "date": null,
+      "url": "https://www.jhauser.us/arithmetic/TestFloat.html",
+      "doi": null,
+      "version": null,
+      "verification": "PUBLIC_DOCUMENTARY_VERIFIED",
+      "capability": {
+        "pt": "Testes de conformidade de operações de ponto flutuante com referência de software.",
+        "en": "Conformance tests for floating-point operations using a software reference."
+      }
+    },
+    {
+      "id": "PYTORCH",
+      "authors": "PyTorch project",
+      "title": "Numerical accuracy",
+      "date": null,
+      "url": "https://docs.pytorch.org/docs/2.8/notes/numerical_accuracy.html",
+      "doi": null,
+      "version": "2.8",
+      "verification": "PUBLIC_DOCUMENTARY_VERIFIED",
+      "capability": {
+        "pt": "Contexto público sobre não associatividade e diferenças entre plataformas. A nota geral não estabelece o caminho aritmético de cumsum no L40S.",
+        "en": "Public context on non-associativity and cross-platform differences. The general note leaves the L40S cumsum arithmetic path unspecified."
+      }
+    }
+  ],
+  "comparison_artifact": {
+    "author": "Yasha Khandelwal",
+    "title": "ai-chip-integrity",
+    "repository": "https://github.com/tech4biz-yasha/ai-chip-integrity",
+    "commit": "0ce195bad1be8dd3106a84156c415e8313054c37",
+    "evidence_ids": [
+      "binding",
+      "script",
+      "log"
+    ],
+    "verification": "REUSED_LOCAL_BYTE_VERIFIED_BINDING",
+    "pinned_files": [
+      {
+        "url": "https://raw.githubusercontent.com/tech4biz-yasha/ai-chip-integrity/0ce195bad1be8dd3106a84156c415e8313054c37/results/evidence/cumsum_check.py",
+        "sha256": "7a17e54a1a45f4b78dfd15da077ba8ea98dd1cdd65e011a387ae0db08814b3a3"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/tech4biz-yasha/ai-chip-integrity/0ce195bad1be8dd3106a84156c415e8313054c37/results/evidence/l40s_cumsum_check.txt",
+        "sha256": "dc8eb1a751c0d83aaec94abdcfb7c7d565351bc938626c7a298cc10de0156ca4"
+      }
+    ]
+  }
+}

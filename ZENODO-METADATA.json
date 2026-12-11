@@ -1,0 +1,32 @@
+{
+  "status": "LOCAL_CANDIDATE",
+  "title": "Independent Numerical Reconstruction and Reproduction of a GPU-Observed FP16 Accumulation Discrepancy Using Exact CPU Arithmetic",
+  "additional_titles": [
+    {
+      "title": "Reconstrução e reprodução numérica independente de uma divergência de acumulação FP16 observada em GPU utilizando aritmética exata em CPU",
+      "lang": "pt-BR",
+      "type": "translated"
+    }
+  ],
+  "type": "Report",
+  "version": "1.0.0",
+  "creators": [
+    {
+      "name": "Rangel, Thales",
+      "orcid": "0000-0002-0629-9731"
+    }
+  ],
+  "version_doi": "{{BH_DOI}}",
+  "concept_doi": null,
+  "publication_date": null,
+  "license": null,
+  "languages": [
+    "en",
+    "pt-BR"
+  ],
+  "deposit_route": "zenodo-api",
+  "related_sources": [
+    "https://raw.githubusercontent.com/tech4biz-yasha/ai-chip-integrity/0ce195bad1be8dd3106a84156c415e8313054c37/results/evidence/cumsum_check.py",
+    "https://raw.githubusercontent.com/tech4biz-yasha/ai-chip-integrity/0ce195bad1be8dd3106a84156c415e8313054c37/results/evidence/l40s_cumsum_check.txt"
+  ]
+}
