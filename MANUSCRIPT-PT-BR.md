@@ -2,7 +2,7 @@
 
 **Thales Rangel** · [ORCID 0000-0002-0629-9731](https://orcid.org/0000-0002-0629-9731)
 
-DOI: {{BH_DOI}}
+DOI: 10.5281/zenodo.25092592
 
 ## Resumo
 

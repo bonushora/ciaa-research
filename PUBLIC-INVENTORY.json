@@ -4,97 +4,97 @@
     {
       "path": "ATTRIBUTION.md",
       "license_for_project_owned_content": "CC-BY-4.0",
-      "sha256_pre_doi": "01ea25153f90ac948163bf65653edcb6a00a756396db5e57974ec4fc3381599d"
+      "sha256": "01ea25153f90ac948163bf65653edcb6a00a756396db5e57974ec4fc3381599d"
     },
     {
       "path": "CITATION.cff",
       "license_for_project_owned_content": "CC-BY-4.0",
-      "sha256_pre_doi": "8be6dfee4275ffcd6110022e56d556a02ea59e765990cef5c47787563b71fcc4"
+      "sha256": "ede0c881cc9771a019fcd5e828082258934c09a1935a6b90089b36bd2cb83810"
     },
     {
       "path": "LICENSE.md",
       "license_for_project_owned_content": null,
-      "sha256_pre_doi": "ec1c1460bef19304303cd625a9026e150cc04c0869fc546d6bee021671b354de"
+      "sha256": "ec1c1460bef19304303cd625a9026e150cc04c0869fc546d6bee021671b354de"
     },
     {
       "path": "LICENSES/Apache-2.0.txt",
       "license_for_project_owned_content": null,
-      "sha256_pre_doi": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
     },
     {
       "path": "LICENSES/CC-BY-4.0.md",
       "license_for_project_owned_content": null,
-      "sha256_pre_doi": "613822a37a1d4f1e021f053537993af7b9d1f9f7f6fbdf96627ba51e01b22546"
+      "sha256": "613822a37a1d4f1e021f053537993af7b9d1f9f7f6fbdf96627ba51e01b22546"
     },
     {
       "path": "MANUSCRIPT-EN.md",
       "license_for_project_owned_content": "CC-BY-4.0",
-      "sha256_pre_doi": "4a4fd41bd4b1e45100d961d5064b4fc9f74e35239c57858a85458b19011e0fec"
+      "sha256": "7d11c9f419e82cb4892160dd858b2e9351cc9b33c37685fad962114232992cc1"
     },
     {
       "path": "MANUSCRIPT-PT-BR.md",
       "license_for_project_owned_content": "CC-BY-4.0",
-      "sha256_pre_doi": "11d7e3e0ff6a438b9c9bc2c0129a4f0db206a02881c41cc485332c92da8b2c2b"
+      "sha256": "2887d3f61eb5e4779555ff6fff4ee597773c745ce6e707af0065d209b17ac1e4"
     },
     {
       "path": "README.md",
       "license_for_project_owned_content": "CC-BY-4.0",
-      "sha256_pre_doi": "5d87568e9b6a1a7f31521e9e5411b5012106421ce01db864206de1ec290a45d0"
+      "sha256": "0e1211212532a2e266a110226114a71e7ef61167374d8f215069fe3e8fc167c5"
     },
     {
       "path": "REFERENCES.json",
       "license_for_project_owned_content": "CC-BY-4.0",
-      "sha256_pre_doi": "bd4cc9249ecd53391a8685335fe9b6c7c7a1c8bed4094ef288c0fb843a98c1a8"
+      "sha256": "bd4cc9249ecd53391a8685335fe9b6c7c7a1c8bed4094ef288c0fb843a98c1a8"
     },
     {
       "path": "REPRODUCTION.md",
       "license_for_project_owned_content": "CC-BY-4.0",
-      "sha256_pre_doi": "bc9bb2fe6be6c2d23d9d7aacde19a9bc5e278e0f193dfd02c9cb575f72bf388a"
+      "sha256": "bc9bb2fe6be6c2d23d9d7aacde19a9bc5e278e0f193dfd02c9cb575f72bf388a"
     },
     {
       "path": "ZENODO-METADATA.json",
       "license_for_project_owned_content": "CC-BY-4.0",
-      "sha256_pre_doi": "a024230f8d1dc900189ae180bbfeb78e68cb63618633ff7dce117ae13c9173de"
+      "sha256": "564e9853c6ee1bb13934f22891cb82cb6b7c584ed56ce1eef0d27f7e88b9ef6e"
     },
     {
       "path": "lab/evidence/experiments.json",
       "license_for_project_owned_content": "CC-BY-4.0",
-      "sha256_pre_doi": "329a89bb38147e52c66a19ce558a125de9acd263a4fe192426ef5a6f3bee526b"
+      "sha256": "329a89bb38147e52c66a19ce558a125de9acd263a4fe192426ef5a6f3bee526b"
     },
     {
       "path": "lab/evidence/vectors.json",
       "license_for_project_owned_content": "CC-BY-4.0",
-      "sha256_pre_doi": "9bee1e53549a5e4a7cd0ffac4042f72996f4093df0d3d446db7b09cb3b5ac627"
+      "sha256": "9bee1e53549a5e4a7cd0ffac4042f72996f4093df0d3d446db7b09cb3b5ac627"
     },
     {
       "path": "lab/src/binary.py",
       "license_for_project_owned_content": "Apache-2.0",
-      "sha256_pre_doi": "55de3fe82c04152e8ec89ca68b17ed39dab01f1613e19e0839f41dec8e28f885"
+      "sha256": "55de3fe82c04152e8ec89ca68b17ed39dab01f1613e19e0839f41dec8e28f885"
     },
     {
       "path": "lab/src/bounds.py",
       "license_for_project_owned_content": "Apache-2.0",
-      "sha256_pre_doi": "d7325bb017fdb8aff079be86dfbe0072e53d2088b2bf6c6269961b9da61a641c"
+      "sha256": "d7325bb017fdb8aff079be86dfbe0072e53d2088b2bf6c6269961b9da61a641c"
     },
     {
       "path": "lab/src/lab.py",
       "license_for_project_owned_content": "Apache-2.0",
-      "sha256_pre_doi": "6de0cccad7c4275bc33adff953e477214c5b81f61caa1d12b3c0630763b2a257"
+      "sha256": "6de0cccad7c4275bc33adff953e477214c5b81f61caa1d12b3c0630763b2a257"
     },
     {
       "path": "lab/src/oracle.py",
       "license_for_project_owned_content": "Apache-2.0",
-      "sha256_pre_doi": "fc776f6bd69e1a4ed5d0ad8f0f8607e67f582e394a39441223d723dad9561e74"
+      "sha256": "fc776f6bd69e1a4ed5d0ad8f0f8607e67f582e394a39441223d723dad9561e74"
     },
     {
       "path": "lab/tests/test_arithmetic.py",
       "license_for_project_owned_content": "Apache-2.0",
-      "sha256_pre_doi": "a7a8fa9df1ca1725eeb77530cd14d49f4cfc1314310cd4e28910909fade0e92d"
+      "sha256": "a7a8fa9df1ca1725eeb77530cd14d49f4cfc1314310cd4e28910909fade0e92d"
     },
     {
       "path": "lab/tests/test_lab.py",
       "license_for_project_owned_content": "Apache-2.0",
-      "sha256_pre_doi": "038ea384a633e83428ec50b0365977cea4b625f71b03c82633ad4753392e6063"
+      "sha256": "038ea384a633e83428ec50b0365977cea4b625f71b03c82633ad4753392e6063"
     }
   ],
   "generated_integrity_files": [
@@ -111,12 +111,14 @@
       "sha256": "dc8eb1a751c0d83aaec94abdcfb7c7d565351bc938626c7a298cc10de0156ca4"
     }
   ],
-  "version_doi_status": "NOT_RESERVED",
+  "version_doi_status": "RESERVED",
   "doi_dependent_files": [
     "CITATION.cff",
     "MANUSCRIPT-EN.md",
     "MANUSCRIPT-PT-BR.md",
     "README.md",
     "ZENODO-METADATA.json"
-  ]
+  ],
+  "version_doi": "10.5281/zenodo.25092592",
+  "publication_status": "DRAFT"
 }

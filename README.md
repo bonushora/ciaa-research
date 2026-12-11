@@ -7,6 +7,6 @@ Bilingual technical report on an FP16 prefix reconstructed from Yasha Khandelwal
 [PT-BR](MANUSCRIPT-PT-BR.md) · [English](MANUSCRIPT-EN.md) · [Reproduction](REPRODUCTION.md) · [References](REFERENCES.json)
 
 Version: v1.0.0  
-DOI: {{BH_DOI}}
+DOI: 10.5281/zenodo.25092592
 
 [Licenças / Licenses](LICENSE.md) | [Atribuições / Attribution](ATTRIBUTION.md) | [Inventário / Inventory](PUBLIC-INVENTORY.json)
