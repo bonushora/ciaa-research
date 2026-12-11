@@ -8,3 +8,5 @@ Bilingual technical report on an FP16 prefix reconstructed from Yasha Khandelwal
 
 Version: v1.0.0  
 DOI: {{BH_DOI}}
+
+[Licenças / Licenses](LICENSE.md) | [Atribuições / Attribution](ATTRIBUTION.md) | [Inventário / Inventory](PUBLIC-INVENTORY.json)

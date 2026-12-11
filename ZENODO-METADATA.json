@@ -1,5 +1,5 @@
 {
-  "status": "LOCAL_CANDIDATE",
+  "status": "PRE_DOI_CANDIDATE",
   "title": "Independent Numerical Reconstruction and Reproduction of a GPU-Observed FP16 Accumulation Discrepancy Using Exact CPU Arithmetic",
   "additional_titles": [
     {
@@ -19,7 +19,6 @@
   "version_doi": "{{BH_DOI}}",
   "concept_doi": null,
   "publication_date": null,
-  "license": null,
   "languages": [
     "en",
     "pt-BR"
@@ -28,5 +27,11 @@
   "related_sources": [
     "https://raw.githubusercontent.com/tech4biz-yasha/ai-chip-integrity/0ce195bad1be8dd3106a84156c415e8313054c37/results/evidence/cumsum_check.py",
     "https://raw.githubusercontent.com/tech4biz-yasha/ai-chip-integrity/0ce195bad1be8dd3106a84156c415e8313054c37/results/evidence/l40s_cumsum_check.txt"
-  ]
+  ],
+  "licenses": [
+    "CC-BY-4.0",
+    "Apache-2.0"
+  ],
+  "license_file": "LICENSE.md",
+  "continuation": "operator-assisted official Zenodo workflow, one deposit for both manuscripts"
 }

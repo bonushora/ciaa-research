@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: Preliminary citation metadata for this local manuscript.
+message: Please cite the CIAA technical report using the preferred citation.
 title: Independent Numerical Reconstruction and Reproduction of a GPU-Observed FP16
   Accumulation Discrepancy Using Exact CPU Arithmetic
 authors:
@@ -8,11 +8,12 @@ authors:
   orcid: https://orcid.org/0000-0002-0629-9731
 version: 1.0.0
 preferred-citation:
-  type: unpublished
+  type: report
   title: Independent Numerical Reconstruction and Reproduction of a GPU-Observed FP16
     Accumulation Discrepancy Using Exact CPU Arithmetic
   authors:
   - given-names: Thales
     family-names: Rangel
     orcid: https://orcid.org/0000-0002-0629-9731
-  doi: '{{BH_DOI}}'
+  license: CC-BY-4.0
+  # doi: '{{BH_DOI}}'
